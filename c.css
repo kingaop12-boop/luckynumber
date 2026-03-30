@@ -1,0 +1,117 @@
+/* ===== พื้นหลังเต็มจอ ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)),
+        url("https://i.postimg.cc/RZWd8WBN/IMG-5851.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+}
+
+/* ===== จัดกลางหน้าจอ ===== */
+.container {
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+/* ===== รูปโปรไฟล์ ===== */
+.profile {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 3px solid #3b82f6;
+    box-shadow: 0 0 25px rgba(59,130,246,0.7);
+
+    margin-bottom: 15px;
+}
+
+/* ===== ข้อความ ===== */
+h1 {
+    margin: 10px 0;
+}
+
+.subtitle {
+    color: #cbd5f5;
+    font-size: 14px;
+}
+
+.bio {
+    margin-bottom: 20px;
+}
+
+/* ===== ปุ่ม ===== */
+.link {
+    display: block;
+    background: #1e293b;
+
+    padding: 15px;
+    margin: 10px auto;
+    width: 250px;
+
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+/* hover */
+.link:hover {
+    background: #3b82f6;
+    transform: scale(1.05);
+}
+.container {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.link {
+    display: block;
+    background: #1e293b;
+    padding: 15px;
+    margin: 10px auto;
+    width: 250px;
+
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+
+    transition: 0.3s;
+    font-weight: bold;
+
+    /* 🔥 แสง */
+    box-shadow: 0 0 10px #3b82f6, 0 0 20px #3b82f6;
+}
+
+.link:hover {
+    background: #3b82f6;
+    transform: scale(1.08);
+
+    /* 🔥 แรงขึ้นตอน hover */
+    box-shadow: 0 0 20px #3b82f6, 0 0 40px #3b82f6;
+}
